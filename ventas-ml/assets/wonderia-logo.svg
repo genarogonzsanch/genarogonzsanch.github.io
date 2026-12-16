@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+  <title id="title">WonderIA</title>
+  <desc id="desc">Isotipo abstracto de WonderIA</desc>
+  <defs>
+    <linearGradient id="g" x1="18" y1="13" x2="78" y2="83" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#776DFF"/>
+      <stop offset="1" stop-color="#5148D8"/>
+    </linearGradient>
+  </defs>
+  <rect width="96" height="96" rx="27" fill="url(#g)"/>
+  <path d="M22 27.5 32.8 68 48 38.6 63.2 68 74 27.5" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="76" cy="21" r="6" fill="#73E4E3"/>
+</svg>
+
